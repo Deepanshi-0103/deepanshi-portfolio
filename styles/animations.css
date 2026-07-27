@@ -1,0 +1,129 @@
+/* Keyframe utilities — keep transforms GPU-friendly */
+
+@keyframes float-blob {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  33% {
+    transform: translate3d(4%, -6%, 0) scale(1.05);
+  }
+  66% {
+    transform: translate3d(-5%, 3%, 0) scale(0.96);
+  }
+}
+
+@keyframes gradient-shift {
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+@keyframes pulse-glow {
+  0%,
+  100% {
+    opacity: 0.45;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.75;
+    transform: scale(1.08);
+  }
+}
+
+@keyframes marquee {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes marquee-reverse {
+  from {
+    transform: translate3d(-50%, 0, 0);
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 24px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes spin-slow {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-float-blob {
+  animation: float-blob 18s var(--ease-out-quart, ease-in-out) infinite;
+}
+
+.animate-float-blob-delayed {
+  animation: float-blob 22s var(--ease-out-quart, ease-in-out) infinite reverse;
+  animation-delay: -6s;
+}
+
+.animate-gradient-shift {
+  background-size: 200% 200%;
+  animation: gradient-shift 12s ease infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 5s ease-in-out infinite;
+}
+
+.animate-marquee {
+  animation: marquee 32s linear infinite;
+}
+
+.animate-marquee-reverse {
+  animation: marquee-reverse 32s linear infinite;
+}
+
+.animate-rise-in {
+  animation: rise-in 0.8s var(--ease-out-expo, ease) both;
+}
+
+.timeline-dot-active {
+  background: #fff !important;
+  box-shadow:
+    0 0 0 4px rgba(168, 85, 247, 0.35),
+    0 0 18px rgba(168, 85, 247, 0.8);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-blob,
+  .animate-float-blob-delayed,
+  .animate-gradient-shift,
+  .animate-pulse-glow,
+  .animate-marquee,
+  .animate-marquee-reverse,
+  .animate-rise-in {
+    animation: none !important;
+  }
+}
