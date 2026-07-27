@@ -127,7 +127,7 @@ export function PersonalChatbot() {
                 <Bot className="size-4" />
               </div>
               <div className="min-w-0 flex-1">
-                <p className="text-[0.78rem] font-semibold text-white">Deepanshi's Bot</p>
+                <p className="text-[0.78rem] font-semibold text-white">Deepanshi&apos;s Bot</p>
                 <div className="flex items-center gap-1.5">
                   <span className="size-1.5 rounded-full bg-emerald-400" />
                   <p className="text-[0.62rem] text-white/40">Always online</p>
