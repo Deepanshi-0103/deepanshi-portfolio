@@ -13,21 +13,35 @@ type TechMarqueeProps = {
 };
 
 function TechItem({ tech }: { tech: TechIcon }) {
-  const src = `https://cdn.simpleicons.org/${tech.slug}/${tech.color}`;
+  const [failed, setFailed] = useState(false);
+  const src =
+    tech.src ?? `https://cdn.simpleicons.org/${tech.slug}/${tech.color}`;
 
   return (
     <div className="flex w-[7.5rem] shrink-0 flex-col items-center gap-3 px-3">
       <div className="flex size-14 items-center justify-center sm:size-16">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src={src}
-          alt={tech.name}
-          width={48}
-          height={48}
-          className="size-10 object-contain sm:size-12"
-          loading="eager"
-          decoding="async"
-        />
+        {failed ? (
+          <span
+            aria-hidden
+            className="flex size-10 items-center justify-center rounded-lg border border-white/15 bg-white/5 font-mono text-[0.65rem] font-semibold text-white/70 sm:size-12 sm:text-xs"
+            style={{ color: `#${tech.color}` }}
+          >
+            {tech.name.slice(0, 3).toUpperCase()}
+          </span>
+        ) : (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img
+            src={src}
+            alt=""
+            aria-hidden
+            width={48}
+            height={48}
+            className="size-10 object-contain sm:size-12"
+            loading="lazy"
+            decoding="async"
+            onError={() => setFailed(true)}
+          />
+        )}
       </div>
       <span className="text-center text-[0.7rem] tracking-wide text-white/45 sm:text-xs">
         {tech.name}

@@ -6,7 +6,6 @@ import {
   GitBranch,
   Info,
   ImageIcon,
-  Play,
   X,
 } from "lucide-react";
 import type { Project } from "@/data/projects";
@@ -138,29 +137,6 @@ export function ProjectCard({ project }: ProjectCardProps) {
               <GitBranch className="size-3.5" />
               Source
             </a>
-          )}
-
-          {!isPlaceholder && (
-            project.demoVideoUrl ? (
-              <a
-                href={project.demoVideoUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                data-cursor="hover"
-                className="inline-flex items-center gap-1.5 rounded-full border border-white/12 bg-white/5 px-4 py-2 text-xs text-white/75 transition-colors hover:border-[var(--accent)]/40 hover:text-[var(--accent-soft)]"
-              >
-                <Play className="size-3.5" />
-                Demo Video
-              </a>
-            ) : (
-              <span
-                className="inline-flex items-center gap-1.5 rounded-full border border-white/8 px-4 py-2 text-xs text-white/30"
-                title="Add demoVideoUrl in data/projects.ts"
-              >
-                <Play className="size-3.5" />
-                Demo Video
-              </span>
-            )
           )}
 
           {isPlaceholder && (

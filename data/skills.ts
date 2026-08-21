@@ -16,6 +16,8 @@ export type TechIcon = {
   /** simpleicons.org slug */
   slug: string;
   color: string;
+  /** Optional local/CDN override when simpleicons CDN fails */
+  src?: string;
 };
 
 /** Rotating verb after "Technologies i …" — swaps every 1s */
@@ -42,7 +44,7 @@ export const techRowPrimary: TechIcon[] = [
   { name: "Tailwind", slug: "tailwindcss", color: "06B6D4" },
   { name: "HTML5", slug: "html5", color: "E34F26" },
   { name: "CSS3", slug: "css", color: "663399" },
-  { name: "AWS", slug: "amazonwebservices", color: "FF9900" },
+  { name: "AWS", slug: "amazonwebservices", color: "FF9900", src: "/icons/aws.svg" },
   { name: "Express", slug: "express", color: "FFFFFF" },
   { name: "Bootstrap", slug: "bootstrap", color: "7952B3" },
   { name: "GSAP", slug: "greensock", color: "88CE02" },

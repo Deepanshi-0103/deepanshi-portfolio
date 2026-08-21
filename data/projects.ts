@@ -10,7 +10,6 @@ export type Project = {
   category: ProjectCategory;
   liveUrl?: string;
   githubUrl?: string;
-  demoVideoUrl?: string;
   featured?: boolean;
   placeholder?: boolean;
 };

@@ -37,7 +37,7 @@ type LoadingScreenProps = {
   minDurationMs?: number;
 };
 
-export function LoadingScreen({ minDurationMs = 2800 }: LoadingScreenProps) {
+export function LoadingScreen({ minDurationMs = 1600 }: LoadingScreenProps) {
   const [visible, setVisible] = useState(true);
   const [showFx, setShowFx] = useState(false);
   const [fxFailed, setFxFailed] = useState(false);
@@ -45,11 +45,13 @@ export function LoadingScreen({ minDurationMs = 2800 }: LoadingScreenProps) {
   const { finishLoading } = useLoading();
 
   useEffect(() => {
-    const boot = window.setTimeout(() => setShowFx(true), 120);
+    // Prefetch hero ColorBends while splash shows — avoids blank gap after exit
+    void import("@/components/bits/ColorBends");
+
+    const boot = window.setTimeout(() => setShowFx(true), 80);
     const timer = window.setTimeout(() => {
       setVisible(false);
-      // Don't rely solely on AnimatePresence exit — unlock hero WebGL promptly
-      window.setTimeout(() => finishLoading(), reduced ? 250 : 800);
+      window.setTimeout(() => finishLoading(), reduced ? 180 : 450);
     }, minDurationMs);
 
     return () => {

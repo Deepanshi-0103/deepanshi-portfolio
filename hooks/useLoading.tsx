@@ -35,11 +35,11 @@ export function LoadingProvider({ children }: { children: ReactNode }) {
     window.setTimeout(() => setHasLoaded(true), 400);
   }, []);
 
-  // Absolute fallback so ColorBends always appears
+  // Absolute fallback so splash never hangs forever
   useEffect(() => {
     const failsafe = window.setTimeout(() => {
       finishLoading();
-    }, 7000);
+    }, 4500);
     return () => window.clearTimeout(failsafe);
   }, [finishLoading]);
 
