@@ -85,17 +85,17 @@ export function AboutMeScrollSection() {
     >
       <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] lg:gap-14">
         <div className="max-w-xl">
-          <p className="text-[0.7rem] font-semibold tracking-[0.28em] text-[var(--accent-soft)] uppercase">
+          <p className="font-mono text-[0.7rem] font-medium tracking-[0.28em] text-[var(--accent-soft)] uppercase">
             {aboutMeIntro.eyebrow}
           </p>
           <h3 className="mt-3 font-sans text-[clamp(1.85rem,4vw,2.85rem)] font-bold tracking-tight text-white">
             {aboutMeIntro.heading}
           </h3>
-          <p className="mt-5 text-base leading-relaxed text-white/70 sm:text-lg sm:leading-8">
+          <p className="mt-5 font-serif text-[clamp(1.15rem,2.4vw,1.45rem)] leading-relaxed text-white/80 italic sm:leading-8">
             {aboutMeIntro.lead}
           </p>
           <div
-            className="about-me-body mt-5 space-y-4 text-sm leading-relaxed text-white/50 sm:text-base sm:leading-7 [&_em]:italic [&_em]:text-white/65 [&_strong]:font-semibold [&_strong]:text-white/80"
+            className="about-me-body mt-5 space-y-4 text-sm leading-relaxed text-white/50 sm:text-base sm:leading-7 [&_em]:italic [&_em]:text-white/65 [&_strong]:font-semibold [&_strong]:tracking-tight [&_strong]:text-white/85"
             dangerouslySetInnerHTML={{
               __html: aboutMeIntro.body
                 .split("\n\n")

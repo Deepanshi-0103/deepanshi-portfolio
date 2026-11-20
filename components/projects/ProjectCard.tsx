@@ -25,6 +25,7 @@ const tagSlug: Record<string, string> = {
   MongoDB: "mongodb",
   React: "react",
   GSAP: "greensock",
+  "Framer Motion": "framer",
   HTML5: "html5",
   JavaScript: "javascript",
   "Chrome Extension": "googlechrome",

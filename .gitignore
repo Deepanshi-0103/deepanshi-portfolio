@@ -32,6 +32,10 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.example
+
+# uploaded resume overrides (keep default public/resume.pdf in git)
+/data/uploads/
 
 # vercel
 .vercel

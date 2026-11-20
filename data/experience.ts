@@ -39,12 +39,12 @@ export const experience: ExperienceItem[] = [
   {
     id: "grae-ai",
     year: "2026",
-    company: "Grae-ai",
+    company: "Grae AI",
     role: "AI Systems & Full Stack Developer Intern",
     period: "Apr 2026 – Present",
     location: "Remote",
     description:
-      "Developing scalable healthcare modules with Next.js, Node.js, MongoDB, and REST APIs. Delivered 4+ core modules across API services, dashboards, and secure patient-data workflows.",
+      "Building a multi-tenant healthcare platform (50+ pages, 100+ API routes) with RBAC, Postgres RLS, AWS Cognito, Fastify, and AI voice/WhatsApp integrations for clinical workflows.",
     type: "internship",
     icon: "briefcase",
   },

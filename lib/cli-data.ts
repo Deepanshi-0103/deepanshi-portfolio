@@ -65,6 +65,7 @@ export const CLI_COMMANDS: Record<string, CLICommand> = {
         rows: [
           { label: "IntervAI", value: "AI mock interview platform → intervai-rho.vercel.app" },
           { label: "RepLay", value: "Autonomous CI/CD healing agent → replay-20.vercel.app" },
+          { label: "Basko", value: "Cafe / culinary bar site → bako-web.vercel.app" },
           { label: "Mojito", value: "GSAP motion-driven showcase → mojitotimeee.netlify.app" },
           { label: "YT Focus", value: "Chrome extension — distraction-free YouTube" },
         ],

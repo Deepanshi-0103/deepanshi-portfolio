@@ -18,7 +18,7 @@ export const SITE = {
   phone: "+91 6397225001",
   location: "Noida, Uttar Pradesh",
   availability: "Available for opportunities",
-  resumeUrl: "/resume.pdf",
+  resumeUrl: "/api/resume",
   githubUsername: "Deepanshi-0103",
   githubUrl: "https://github.com/Deepanshi-0103",
   profileImage: "/images/profile.png",
@@ -28,35 +28,41 @@ export const SITE = {
     period: "Oct 2023 to Present",
     sgpa: "8.48",
   },
-  aboutDetail: `I'm a full stack developer who learns fast and shows up ready to build. Curiosity is my default setting. If something new lands in the stack, I dig in until I understand how it works and how to ship with it.
+  aboutDetail: `I build things for the web — from clean, interactive interfaces to the systems running behind them.
 
-On the frontend I care about crisp React and Next.js experiences in TypeScript. On the backend I design APIs and data flows that stay steady under real use. I've also been hands-on with AI integrations, deploying modules end to end, and picking up DevOps habits like containers, CI pipelines, and cloud-friendly workflows so ideas don't stop at the laptop.
+On the frontend, I work with React, Next.js, TypeScript, Tailwind CSS and GSAP to build clean, responsive and interactive experiences. On the backend, I work with Node.js, Express, Fastify, Spring Boot, PostgreSQL and Redis, building APIs, managing data and developing scalable backend systems.
 
-I stay close to current trends without chasing noise: better DX, smarter AI tooling, and systems that are actually maintainable. Proactive by nature, I ask questions early, own outcomes, and enjoy turning messy problems into clean, shippable products.`,
+I've worked on full-stack applications, AI integrations, APIs, database architecture, cloud deployments and automated CI/CD workflows. Working in startups has taught me to take ownership, communicate with clients, turn requirements into solutions and build products from the ground up.
+
+Good code. Clean interfaces. Systems that work. That's my kind of building.`,
   aboutMeIntro: {
     heading: "About me",
-    eyebrow: "hey, real talk",
-    lead: "I'm Deepanshi, a full stack developer who gets energy from turning messy problems into products people can actually use.",
-    /** HTML allowed: <strong>, <em> for light formatting */
-    body: `I build with <strong>React</strong>, <em>Next.js</em>, and TypeScript across the stack — APIs, AI features, and DevOps when it's time to ship for real.
+    eyebrow: "how i build",
+    lead: "I build things for the web — from clean, interactive interfaces to the systems running behind them.",
+    /** HTML allowed: <strong>, <em>, <span class="..."> for light formatting */
+    body: `On the frontend, I work with <strong>React</strong>, <em>Next.js</em>, TypeScript, <strong>Tailwind CSS</strong> and <em>GSAP</em> to build clean, responsive and interactive experiences.
 
-Hackathons keep me sharp. <strong>NASA Space Apps</strong>, <em>Brainwave at DTU</em>, <strong>SIH semifinals</strong>, and <strong>Elites — top 15 of 1050</strong>. Those <em>36-hour sleepless nights</em> taught me what it means to be a real engineer.
+On the backend, I work with <strong>Node.js</strong>, Express, <em>Fastify</em>, Spring Boot, <strong>PostgreSQL</strong> and Redis, building APIs, managing data and developing scalable backend systems.
 
-I'm also a <strong>tech content creator</strong> with <strong>50+ videos</strong> on different tech topics. Curious, proactive, and happiest when a deadline meets a good idea.`,
+I've worked on full-stack applications, <strong>AI integrations</strong>, APIs, database architecture, cloud deployments and automated <em>CI/CD</em> workflows.
+
+I enjoy the entire process: figuring out how something should work, writing the code, solving the tricky bits and finally seeing it come together. Working in startups has taught me to take ownership, communicate with clients, turn requirements into solutions and build products from the ground up.
+
+<em>Good code. Clean interfaces. Systems that work.</em> That's my kind of building.`,
   },
   presenceCopy: {
     heading: "About me",
     title: "Life outside the terminal",
-    story: `When I'm not staring at a screen, I'm usually somewhere with people, motion, or a camera in my hands. Basketball is my reset button. Court time clears my head, keeps me competitive, and reminds me how much I love showing up for a team.
+    story: `Outside of coding, I'm usually playing basketball, exploring new places or spending time with my camera. Basketball keeps me active and competitive, while photography gives me a creative break and helps me notice the little details around me.
 
-Photography is the quieter side of me. It slows everything down until I start noticing light, faces, and tiny details most people walk past. And yeah, I love being on a mic too. Public speaking used to feel scary. Now it feels like the same muscle I use when I explain a system or walk someone through a build.
+I'm also interested in public speaking and meeting new people. I enjoy sharing ideas, having meaningful conversations and getting comfortable stepping outside my comfort zone.
 
-You'll also catch me at events and meetups a lot. Those random conversations have turned into some of my favorite collaborations. Turns out good engineering is rarely a solo sport.`,
+You'll often find me at tech events, hackathons and meetups, connecting with people, exchanging ideas and learning about what others are building. I believe some of the best opportunities and collaborations start with a simple conversation.`,
   },
   stats: {
     years: "01+",
     skills: "15+",
-    leetcode: "250+",
+    leetcode: "300+",
   },
 } as const;
 
@@ -221,12 +227,12 @@ export const SOCIALS = [
 /** Tags shown in the About bento “Core Expertise” card */
 export const BENTO_EXPERTISE = [
   "React.js",
+  "Next.js",
   "TypeScript",
-  "Tailwind CSS",
+  "Tailwind",
   "GSAP",
   "AWS",
-  "GitHub",
-  "Node.js",
+  "Fastify",
 ] as const;
 
 export const NAV_LINKS = [

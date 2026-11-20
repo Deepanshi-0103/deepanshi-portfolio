@@ -86,13 +86,15 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/Deepanshi-0103/Youtube-extension",
   },
   {
-    id: "coming-soon-1",
-    title: "Coming Soon",
-    subtitle: "New Project Slot",
+    id: "basko",
+    title: "Basko",
+    subtitle: "All-Day Culinary Bar Website",
     description:
-      "Fifth project slot reserved — share the details when you're ready and I'll wire it in…",
-    tags: ["TBD"],
-    category: "Full-Stack",
-    placeholder: true,
+      "Scroll-driven cafe site for Basko Noida — menu chapters, gallery frames, reservation CTAs, and motion-heavy storytelling across the full culinary experience…",
+    image: "/images/basko.png",
+    tags: ["Next.js", "React", "TypeScript", "GSAP", "Tailwind CSS", "Framer Motion"],
+    category: "Web Apps",
+    liveUrl: "https://bako-web.vercel.app/",
+    githubUrl: "https://github.com/Deepanshi-0103/Bako-website",
   },
 ];
